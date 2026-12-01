@@ -1,0 +1,17 @@
+name: web-injection-guard
+version: "0.1.0"
+description: "Defense-in-depth prompt-injection guard for Hermes web, browser, MCP, and web-fetching terminal activity: strips invisible Unicode smuggling, scans untrusted outputs, wraps unwrapped web terminal results, enforces web-tainted credential/exfil floors, and escalates risky actions after injection alerts."
+author: "cskwork"
+license: "MIT"
+homepage: "https://github.com/cskwork/hermes-web-injection-guard"
+tags:
+  - security
+  - prompt-injection
+  - web
+  - guard
+provides_hooks:
+  - pre_tool_call
+  - transform_tool_result
+  - on_session_end
+  - on_session_reset
+  - on_session_delete
